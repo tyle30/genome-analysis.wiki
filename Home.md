@@ -29,18 +29,31 @@ PhyloPhlan will use the translated protein sequences from Prokka and construct a
 
 ## **Scheduling**
 In order to finish this project on time, these are the following deadline that I will try to follow. 
+
 2023-MAR-29: Finish project planning
+
 2023-MAR-31: Examine raw data (both DNA and RNA) and quality check reads with FastQC. Submit batch job to assemble data with Megahit. Trim RNA adapters with Trimmomatic. Quality check RNA data again after trimming. 
+
 2023-APR-13: Examine results from Megahit. 
+
 2023-APR-14: Attend compulsory computer lab
+
 2023-APR-18: Bin the assembly data with Metabat, submit a batch job for quality assessment via CheckM
+
 2023-APR-19: Examine the results from CheckM. Annotate the quality checked data with Prokka. Prepare for RNA mapping and submit batch job for BWA.
+
 2023-APR-25: Assess RNA mapping with Samtools + visualize genomes in IGV. Use HTSeq to map reads to genes.
+
 2023-APR-26: Continue assessing RNA mapping and visualization in IGV. Submit batch job for PhyloPhlan
+
 2023-MAY-02: Attend compulsory computer lab
+
 2023-MAY-10: Examine results from PhyloPhlan
+
 2023-MAY-11: Analyze results + prepare presentation
+
 2023-MAY-16: Analyze results + prepare presentation
+
 2023-MAY-17: Presentation of results
 
 By the compulsory computer lab at the second of May, I should be finished running all the software which should leave plenty of time for analysis and interpretation of results. The bottlenecks that I must be aware of are the times required for running Megahit, CheckM, BWA and PhyloPhlan, since these softwares take several hours to run. Therefore I will opt to submit these as batch jobs overnight so I won’t spend any time waiting. 
